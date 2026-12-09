@@ -3,17 +3,14 @@
 </a>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tecnólogo-SENA-2ee67f?style=flat-square&labelColor=0c1812" alt="Tecnólogo SENA" />
-  <img src="https://img.shields.io/badge/Enfoque-Backend-2ee67f?style=flat-square&labelColor=0c1812" alt="Enfoque Backend" />
-  <img src="https://img.shields.io/badge/Mentalidad-Disciplina_•_Constancia_•_Aprender-2ee67f?style=flat-square&labelColor=0c1812" alt="Mentalidad" />
+  <img src="./assets/franja.svg" width="100%" alt="Formación: Tecnólogo SENA · Enfoque: Backend y APIs REST · Mentalidad: Disciplina y constancia" />
 </p>
+
 <p align="center">
-  <a href="https://jmorenoyepes-ai.github.io/"><img src="https://img.shields.io/badge/Portafolio-Visitar-2ee67f?style=flat-square&labelColor=0c1812&logo=githubpages&logoColor=white" alt="Portafolio" /></a>
-  <a href="mailto:jmorenoyepes@gmail.com"><img src="https://img.shields.io/badge/Email-Contacto-2ee67f?style=flat-square&labelColor=0c1812&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://jmorenoyepes-ai.github.io/jugar/"><img src="https://img.shields.io/badge/Modo_carrera-Jugar-f5b942?style=flat-square&labelColor=0c1812&logo=retroarch&logoColor=white" alt="Jugar el modo carrera" /></a>
-  <!-- Cuando tengas LinkedIn, descomenta esta línea:
-  <a href="https://linkedin.com/in/TU-PERFIL"><img src="https://img.shields.io/badge/LinkedIn-Conectar-2ee67f?style=flat-square&labelColor=0c1812&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  -->
+  <a href="https://jmorenoyepes-ai.github.io/"><img src="./assets/btn-portafolio.svg" width="32%" alt="Ver mi portafolio" /></a>
+  <a href="mailto:jmorenoyepes@gmail.com"><img src="./assets/btn-email.svg" width="32%" alt="Escribirme un correo" /></a>
+  <a href="https://jmorenoyepes-ai.github.io/jugar/"><img src="./assets/btn-jugar.svg" width="32%" alt="Jugar el modo carrera" /></a>
+  <!-- Cuando tengas LinkedIn, pídeme un botón igual para agregarlo aquí -->
 </p>
 
 ---
