@@ -133,6 +133,14 @@ Proyecto personal (en desarrollo) para aprender un stack moderno uniendo dos cos
 + 2026  HEAD   Etapa práctica en desarrollo de software · Tecnoparque SENA, Nodo Medellín
 ```
 
+## 🕹️ Actividad de commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jmorenoyepes-ai/jmorenoyepes-ai/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jmorenoyepes-ai/jmorenoyepes-ai/output/pacman-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/jmorenoyepes-ai/jmorenoyepes-ai/output/pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man recorriendo mi gráfica de contribuciones de GitHub" />
+</picture>
+
 <p align="center">
   <sub>Español nativo · Inglés B1 &nbsp;·&nbsp; <i>Disciplina en cada línea de código.</i></sub>
 </p>
